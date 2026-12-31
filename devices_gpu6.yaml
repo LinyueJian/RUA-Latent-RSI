@@ -1,0 +1,4 @@
+devices:
+  env: cpu
+  render: [6]
+  model: [6]
